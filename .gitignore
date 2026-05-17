@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large or local-only files (add any massive raw CSVs here)
+data_raw/best_model.pkl
+*.log
+
+# OS cruft
+.DS_Store
+Thumbs.db
